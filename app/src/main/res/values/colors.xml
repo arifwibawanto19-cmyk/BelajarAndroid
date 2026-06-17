@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+
+    <color name="bg_background">#0F0E13</color>      <color name="bg_card">#1A1921</color>            <color name="text_primary">#FFFFFF</color>       <color name="text_secondary">#8E8D99</color>     <color name="accent_blue">#00E5FF</color>        <color name="btn_submit">#2ED573</color>         <color name="btn_signup">#1E90FF</color>         <color name="btn_exit">#FF4757</color>           </resources>
